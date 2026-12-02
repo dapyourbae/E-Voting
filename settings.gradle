@@ -1,0 +1,2 @@
+rootProject.name = "PendataanPemilih"
+include ':app'
