@@ -44,7 +44,7 @@ Catatan emulator: atur lokasi lewat Extended Controls > Location, lalu klik Send
 
 ## Download APK
 Setiap push ke branch `main` otomatis membangun APK lewat GitHub Actions.
-Buka tab **Actions** > pilih run terbaru > bagian **Artifacts** > unduh `PendataanPemilih-debug-apk`.
+Buka tab **Actions** > pilih run terbaru > bagian **Artifacts** > unduh `Evoting-debug-apk`.
 
 ## Alur Aplikasi
 Menu > Form Entry > Cek NIK > isi data > Cek Lokasi > Ambil Foto > Submit > Lihat Data > Detail > Hapus
